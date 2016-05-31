@@ -2,6 +2,7 @@
 ===================
 
 Summary of the process:
+
 1. (Optional) download base map / OSM data and load into GPS
 2. Go on the field and start collecting tracks and waypoints using the GPS
 3. Once back at office, do the editing
