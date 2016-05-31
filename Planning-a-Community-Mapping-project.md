@@ -6,7 +6,7 @@ This document is based on the Planning an Open Cities Mapping Project [Guide](li
 
 ### Establishing project foundations
 1. Define the scope of work, clearly defining the objectives:
-  * What will data be used for?
+  * What will data be used for
   * What data will be collected
   * What area will be covered
   * Resources and timeframes 
