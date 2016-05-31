@@ -2,10 +2,11 @@
 ==================================================
 
 Summary of the process:
-1. Go to FieldPapers.org website, make an atlas of the target area, download it and print it.
-2. Download and print Survey Forms
-3. Go on the field and start collecting features using FP and Survey Forms
-4. Once back at office, do data entry (draw data in JOSM ad add features)
+
+ 1. Go to FieldPapers.org website, make an atlas of the target area, download it and print it.
+ 2. Download and print Survey Forms
+ 3. Go on the field and start collecting features using FP and Survey Forms
+ 4. Once back at office, do data entry (draw data in JOSM ad add features)
 
 Variant of the process: digitize features with JOSM before generating FieldPapers atlas map.
 
@@ -53,13 +54,14 @@ This approach requires a worning internet connection and may be a bit slow depen
 Once satisfied with the data, commit it on OpenStreetMap server.
 
 Reference (en): http://learnosm.org/en/mobile-mapping/field-papers/
+
 Reference (fr): http://learnosm.org/fr/mobile-mapping/field-papers/
 
 ## Variant of the process: digitize features before generating Field Papers atlas map
 
-A variant of the approach is to draw features (buildings, roads, POIs, etc) with JOSM before printing the atlas and going to the field.
-1. Draw features on JOSM
+A variant of the approach is to draw features (buildings, roads, POIs, etc) with JOSM before printing the atlas and going to the field:
 
+1. Draw features on JOSM
 2. Commit them on OpenStreetMap (even if with few attributes or no attribute at all)
 3. Use FieldPapers to generate / print an Atlas Map as explained before.
 
@@ -67,5 +69,7 @@ The advantage of this method is that when the surveyor goes to the field, the fo
 
 ### References
   [1]: [FieldPapers LearnOSM Guide](http://learnosm.org/fr/mobile-mapping/field-papers/)
+
   [2]: [FieldPapers website](http://fieldpapers.org/)
+
   [3]: Open Data for Resilience Initiative: Planning an Open Cities Mapping Project
