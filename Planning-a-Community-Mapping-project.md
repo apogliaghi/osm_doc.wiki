@@ -18,10 +18,10 @@ After completing the remote data collection, in the second step the contribution
 This report aims to outline how community mapping works, its principles and potential pitfalls.
 The main phases of the process are as follows:
 
+              ### Establishing project foundations
+              ### Preparatory work for field mapping
+              ### Data collection process
 
-### Establishing project foundations
-### Preparatory work for field mapping
-### Data collection process
 
 ### Establishing project foundations
 
@@ -29,7 +29,6 @@ The main phases of the process are as follows:
 
 Before starting with data collection activities, it is important to identify key actors which can be involved with the community mapping, building strong planning and development partnerships with local and national governments, universities and scientific communities, civil society organizations, OSM Community, Non Governmental Organisations (NGOs), international funders, and the voluntary sector.
 Involvement of government institutions can bring different advantages to the project, such as project legitimacy and planning of activities at a strategic level, while at a more technical point it can add access to available data, logistics support and provision of resources and experts with knowledge of local territory and issues.
-
 OpenDRI for Comoros project is funded by the World Bank (WB) and GFDRR (Global Facilities for Disaster Reduction and Recovery), in close collaboration with the Government of Comoros and particularly la Direction Générale de la Sécurité Civile (DGSC), the main counterpart. Other insitutions that could be involved are: _NAME OF THE INVOLVED INSTITUTIONS_
 
 Before starting with the activities, needs and priorities for the data to be collected have to be identified in close consultation with the DGSC.
@@ -55,25 +54,19 @@ _After meeting with DGSC, _IDENTIFIED KEY VULNERABLE ARE are (see map) while fie
 5. Building the data model
 Being disaster preparedness the main objective of the project, data collection activities should be focused on capturing critical infrastructures and their relevant attributes have to be clearly defined before to start the data collection process, structuring the data model.
 The data model is a detailed description of the data to be collected during the project: the features to be identified and the attributes to be collected, to be agreed between GESP and DGSC.
-
 Like the extent of the area to be mapped, amount of data to be collected has some constraint to be considered such as quantity, the more attributes has to be on the field the greater the time the staff will spend on the field and sensitivity, some data could be considered private or sensitive and not suitable for sharing. 
-
 Features to be collected could be, for example, Buildings and Roads, with attributes such as: number of floors, usage, construction materials of walls and roofs, etc. (Buildings), Name\Address, Width, Surface Type, One way (Streets). 
 
 _After meeting with DGSC, _DATA MODEL on which data to be collected for the OpenDRI for Comoros project are based, composed by the following FEATURES, with the following TABLE OF ATTRIBUTES_
 
 
 4. Building the team 
-
 The Community Mapping Team for the OpenDRI for Comoros project is basically composed by staff who can be involved in both main tasks of remotely editing in the office and surveying on the field. Our strategy is not to split staff in two different groups of mappers and surveyors but to involve them in both roles, in order to have people on the field who have previously digitized in the office the features they are surveying, also taking advantage of any additional notes they have written, building in this way knowledge with more awareness about the entire process.
 Besides the main tasks of editing and surveying, other activities have to be taken in consideration, such as: Printing Field Papers, Quality Assurance and Data Validation.
 Staff is basically composed by DGSC’s team,  members from other local authorities and university students. DGSC will appoint a person focal point for the project. 
-
 Community Mapping Team is supervised by a single Team Leader provided by GESP, a local expert with experience in GIS and data collection, responsible for the day-to-day activities and time schedule, organizing the project workflow, supervising and aiding mappers and surveyors, managing equipment, logistics and procuring office supplies, acting as interface with DGSC and local authorities. 
 He'll be locally present for the duration of all OSM data collection activities and be supported by a junior local project coordinator, which will be based in the Comoros for the whole duration of the project, responsible for 
-
 The responsible for the whole project is the Project Manager, supervising any aspects of the project, with expertise in GIS, data collection, editing and field surveying. He's also responsible for high-level discussions with partners and local communities.
-
 
 _PROJECT STAFF is composed by XXXX People: Team Leader, Junior Local Coordinator, DGSC’s team,  members from other local authorities and university students_
 
