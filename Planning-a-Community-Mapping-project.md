@@ -40,6 +40,7 @@ In order to clearly define the scope of work, it is useful to focus on the follo
   * What area and how much will be mapped - Definition of key Vulnerable Areas
   * What data how much will be collected - Building Data Model
   * What kind of staff and how many will be needed - Building Team
+  * How long does it take - Timeframe
 
 3. Use of data
 For the definition of the type of data to be collected and key areas to be mapped, it is a very strategic operation to have in mind the main scopes of the project, which in the case of OpenDRI for Comoros is the Disaster Risk Management for two of the three islands of Comoros, Grande Comore and Anjouan, while Mohéli was already covered by a previous project funded by the European Union.
@@ -62,7 +63,7 @@ Features to be collected could be, for example, Buildings and Roads, with attrib
 _After meeting with DGSC, _DATA MODEL on which data to be collected for the OpenDRI for Comoros project are based, composed by the following FEATURES, with the following TABLE OF ATTRIBUTES_
 
 
-4. Building the team (management, roles, responsibilities)
+4. Building the team 
 
 The Community Mapping Team for the OpenDRI for Comoros project is basically composed by staff who can be involved in both main tasks of remotely editing in the office and surveying on the field. Our strategy is not to split staff in two different groups of mappers and surveyors but to involve them in both roles, in order to have people on the field who have previously digitized in the office the features they are surveying, also taking advantage of any additional notes they have written, building in this way knowledge with more awareness about the entire process.
 Besides the main tasks of editing and surveying, other activities have to be taken in consideration, such as: Printing Field Papers, Quality Assurance and Data Validation.
@@ -75,10 +76,6 @@ The responsible for the whole project is the Project Manager, supervising any as
 
 
 _PROJECT STAFF is composed by XXXX People: Team Leader, Junior Local Coordinator, DGSC’s team,  members from other local authorities and university students_
-
-
-
-
 
 
 ### Preparatory work for field mapping
